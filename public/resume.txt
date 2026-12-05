@@ -73,7 +73,7 @@ University of Oulu, Oulu, Finland
   designing a 16-case adversarial test suite for style-escalation
   resistance.
 - Co-authored a research paper formalising security vulnerability
-  methodologies for generative AI systems, submitted to NordSec 2026.
+  methodologies for generative AI systems, submitted to IEEE EuroS&P 2027.
 - Built OpenRouter-based model connectors enabling standardised,
   reproducible evaluation across 4+ T2I model providers (Google, xAI,
   OpenAI and open-source diffusion models).
@@ -142,7 +142,7 @@ https://ieeexplore.ieee.org/document/11253669
 Project page: https://linktr.ee/optiguard
 
 Security evaluation of Text-to-Image generative models (AVISE).
-Submitted to NordSec 2026. https://github.com/ouspg/AVISE
+Submitted to IEEE EuroS&P 2027. https://github.com/ouspg/AVISE
 
 CERTIFICATIONS
 --------------

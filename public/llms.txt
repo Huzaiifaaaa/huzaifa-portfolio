@@ -46,8 +46,8 @@ Plain-text CV: https://huzaifa.eu/resume.txt
   Project page: https://www.oulu.fi/en/projects/beyond-limits-post-quantum-cryptography
 - Research Intern, University of Oulu (Jun 2026 to Aug 2026). Extended the
   AVISE AI security evaluation framework to Text-to-Image models with a
-  16-case adversarial test suite; co-authored a paper submitted to NordSec
-  2026.
+  16-case adversarial test suite; co-authored a paper submitted to IEEE
+  EuroS&P 2027.
 - Full Stack Software Engineer, Datapulse Technologies, Ireland, remote
   (Feb 2024 to Mar 2026). Rebuilt a multi-region whitelabel payment gateway
   now serving 1000+ merchants; 25% performance gain; integrated three
@@ -72,7 +72,7 @@ Plain-text CV: https://huzaifa.eu/resume.txt
   Classification. IEEE EMBC 2025, Copenhagen.
   https://ieeexplore.ieee.org/document/11253669
 - Security evaluation of Text-to-Image generative models (AVISE). Submitted
-  to NordSec 2026.
+  to IEEE EuroS&P 2027.
 
 ## Certifications
 

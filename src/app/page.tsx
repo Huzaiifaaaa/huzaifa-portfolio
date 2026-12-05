@@ -210,7 +210,7 @@ export default function Page() {
                   OpenRouter-based connectors for reproducible evaluation
                   across 4+ model providers, and co-authored a paper on
                   security vulnerability methodology for generative AI,
-                  submitted to NordSec 2026.
+                  submitted to IEEE EuroS&amp;P 2027.
                 </p>
                 <p className="record__tags">
                   <span>Python · Docker · OpenRouter · AI security</span>
@@ -327,7 +327,7 @@ export default function Page() {
                   (AVISE)
                 </h3>
                 <p className="record__org">
-                  Submitted to NordSec 2026
+                  Submitted to IEEE EuroS&amp;P 2027
                 </p>
                 <p className="record__body">
                   Co-authored with the University of Oulu research team.
