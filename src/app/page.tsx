@@ -65,6 +65,12 @@ export default function Page() {
                 Shipping production software since 2022
               </dd>
 
+              <dt className="attrs__key">Current</dt>
+              <dd className="attrs__val">
+                University of Oulu (OUSPG) · Research Assistant, post-quantum
+                cryptography
+              </dd>
+
               <dt className="attrs__key">Prior</dt>
               <dd className="attrs__val">
                 Datapulse Technologies · Full Stack Software Engineer, payment
@@ -118,9 +124,11 @@ export default function Page() {
                   University of Oulu&nbsp;·&nbsp;09/2025 to 06/2027
                 </p>
                 <p className="record__body">
-                  Specialisation in Cyber Security, Software and Data Security.
+                  Specialisation in Cyber Security,
                   Coursework in distributed systems, advanced software quality and security,
                   cryptographic systems, security engineering, professional software engineering, data mining.
+                  Thesis (in progress): security testing of post-quantum
+                  cryptography libraries.
                 </p>
                 <p className="record__tags">
                   <span>Cyber security · Cryptography · Distributed systems</span>
@@ -155,6 +163,40 @@ export default function Page() {
             </div>
 
             <div className="record record--s3">
+              <div className="record__entry">
+                <h3 className="record__title">
+                  Research Assistant · Post-Quantum Cryptography
+                </h3>
+                <p className="record__org">
+                  <Redacted label="Reveal employer">
+                    University of Oulu (OUSPG)
+                  </Redacted>
+                  &nbsp;·&nbsp;Oulu, Finland&nbsp;·&nbsp;11/2026 to Present
+                </p>
+                <p className="record__body">
+                  Security testing of open-source post-quantum cryptography
+                  libraries to find vulnerabilities, in Work Package 5
+                  (Implementation Security) of{" "}
+                  <a
+                    className="dossier__link"
+                    href="https://www.oulu.fi/en/projects/beyond-limits-post-quantum-cryptography"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    BLimPQC
+                  </a>
+                  , a Business Finland-funded consortium with Bittium, Ericsson, Jutel, SSH
+                  Communications Security, Xiphera, Icareus and VTT. Analysing
+                  the PQC library landscape and implementation vulnerability
+                  classes, and reporting progress at WP5 project meetings. My
+                  master&apos;s thesis, in progress, is on security testing of
+                  PQC libraries.
+                </p>
+                <p className="record__tags">
+                  <span>Post-quantum cryptography · Security testing · Vulnerability research</span>
+                </p>
+              </div>
+
               <div className="record__entry">
                 <h3 className="record__title">Research Intern</h3>
                 <p className="record__org">

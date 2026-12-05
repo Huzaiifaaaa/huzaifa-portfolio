@@ -2,8 +2,10 @@
 
 Full Stack Software Engineer based in Oulu, Finland, specialising in payment
 infrastructure and security-critical systems. 3+ years shipping production
-systems across FinTech and DefTech. Studying for an MSc in Computer Science &
-Engineering (Cyber Security) at the University of Oulu.
+systems across FinTech and DefTech. Currently a Research Assistant at the
+University of Oulu (OUSPG), security-testing post-quantum cryptography
+libraries on the BLimPQC project, while studying for an MSc in Computer
+Science & Engineering (Cyber Security).
 
 Email: mhuzaifa404@proton.me
 GitHub: https://github.com/huzaiifaaaa
@@ -21,7 +23,8 @@ Plain-text CV: https://huzaifa.eu/resume.txt
   RabbitMQ.
 - Cloud and DevOps: Azure, Google Cloud, Docker, Kubernetes, Jenkins, GitHub
   Actions, CI/CD, Azure Sentinel.
-- Security and compliance: PCI-DSS, GDPR, OWASP Top 10, SIEM.
+- Security and compliance: PCI-DSS, GDPR, OWASP Top 10, SIEM, post-quantum
+  cryptography library testing.
 - Engineering practice: system design, distributed systems, Agile/Scrum, unit
   and automated testing (Playwright, Selenium).
 - Spoken languages: English (fluent, C1/C2), Finnish (beginner, A1).
@@ -35,6 +38,12 @@ Plain-text CV: https://huzaifa.eu/resume.txt
 
 ## Experience
 
+- Research Assistant / Master's Thesis Worker, Post-Quantum Cryptography,
+  University of Oulu, OUSPG (Nov 2026 to present). BLimPQC project
+  (Business Finland-funded), Work Package 5: Implementation Security.
+  Security testing of open-source PQC libraries to find vulnerabilities;
+  master's thesis on security testing of PQC libraries.
+  Project page: https://www.oulu.fi/en/projects/beyond-limits-post-quantum-cryptography
 - Research Intern, University of Oulu (Jun 2026 to Aug 2026). Extended the
   AVISE AI security evaluation framework to Text-to-Image models with a
   16-case adversarial test suite; co-authored a paper submitted to NordSec

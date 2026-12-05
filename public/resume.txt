@@ -13,9 +13,10 @@ security-critical systems, from PCI-DSS compliant gateways processing
 thousands of daily transactions to embedded cryptographic systems for
 defence infrastructure. 3+ years shipping production systems across FinTech
 and DefTech, proficient across Java (Spring Boot) and C#/.NET microservices,
-React, and cloud infrastructure (Azure, Kubernetes, CI/CD). Studying for an
-MSc in Computer Science & Engineering (Cyber Security) at the University of
-Oulu.
+React, and cloud infrastructure (Azure, Kubernetes, CI/CD). Currently a
+Research Assistant at the University of Oulu (OUSPG), security-testing
+post-quantum cryptography libraries on the BLimPQC project, while studying
+for an MSc in Computer Science & Engineering (Cyber Security).
 
 TECHNICAL SKILLS
 ----------------
@@ -28,7 +29,8 @@ Cloud/DevOps: Azure, Google Cloud, Docker, Kubernetes, Jenkins, GitHub
              Actions, CI/CD, observability and monitoring (Azure Sentinel)
 Practice:    System design, distributed systems, OOP, Agile/Scrum, unit
              testing, test automation (Playwright, Selenium)
-Security:    PCI-DSS, GDPR, OWASP Top 10, SIEM
+Security:    PCI-DSS, GDPR, OWASP Top 10, SIEM, post-quantum cryptography
+             library testing
 AI tools:    Claude Code, Codex, Cursor, GitHub Copilot
 
 EDUCATION
@@ -40,6 +42,8 @@ University of Oulu, Oulu, Finland
   Cryptographic Systems & their Weaknesses, Security Engineering,
   Professional Software Engineering Processes & Human Factors, Software
   Project, Data Mining, International Crisis Management.
+- Thesis (in progress): security testing of post-quantum cryptography
+  libraries.
 
 BSc Computer Science                            Aug 2020 to May 2024
 National University of Sciences & Technology, Islamabad, Pakistan
@@ -48,6 +52,21 @@ National University of Sciences & Technology, Islamabad, Pakistan
 
 EXPERIENCE
 ----------
+Research Assistant / Master's Thesis Worker,
+Post-Quantum Cryptography                       Nov 2026 to Present
+University of Oulu, OUSPG (Oulu University Secure Programming Group),
+Oulu, Finland
+- Project: BLimPQC (Business Finland-funded), Work Package 5:
+  Implementation Security. Consortium: University of Oulu with Bittium,
+  Ericsson, Jutel, SSH Communications Security, Xiphera, Icareus and VTT.
+  Project page: https://www.oulu.fi/en/projects/beyond-limits-post-quantum-cryptography
+  Supervisor: Prof. Kimmo Halunen.
+- Security testing of open-source PQC libraries to find vulnerabilities.
+- Master's thesis (in progress) on security testing of PQC libraries.
+- Analysing the PQC library landscape and implementation vulnerability
+  classes.
+- Reporting progress at WP5 project meetings.
+
 Research Intern                                 Jun 2026 to Aug 2026
 University of Oulu, Oulu, Finland
 - Extended the AVISE security evaluation framework to Text-to-Image models,

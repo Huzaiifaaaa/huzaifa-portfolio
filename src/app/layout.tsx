@@ -20,7 +20,7 @@ const siteUrl =
   process.env.SITE_URL ?? "https://huzaifa.eu";
 
 const description =
-  "Muhammad Huzaifa: Full Stack Software Engineer and MSc Computer Science & Engineering (Cyber Security) student at the University of Oulu, Finland. Payment gateway engineering at Datapulse Technologies, defence systems at Rapidev, open source on Apache AGE, and AI security research on the AVISE framework.";
+  "Muhammad Huzaifa: Full Stack Software Engineer and Research Assistant at the University of Oulu (OUSPG), Finland, security-testing post-quantum cryptography libraries on the BLimPQC project. MSc Computer Science & Engineering (Cyber Security) student. Previously payment gateway engineering at Datapulse Technologies, defence systems at Rapidev, open source on Apache AGE, and AI security research on the AVISE framework.";
 
 const title = "Huzaifa · Software Engineer";
 
@@ -62,6 +62,7 @@ export const metadata: Metadata = {
     "Kubernetes",
     "Apache AGE",
     "AI Security",
+    "Post-Quantum Cryptography",
     "OWASP Top 10",
   ],
   openGraph: {
@@ -114,6 +115,7 @@ const personSchema = {
     "OWASP Top 10",
     "SIEM",
     "AI Security",
+    "Post-Quantum Cryptography",
     "Java / Spring Boot",
     "C# / ASP.NET Core",
     "React",
@@ -137,6 +139,12 @@ const personSchema = {
   ],
   affiliation: [{ "@type": "CollegeOrUniversity", name: "University of Oulu" }],
   hasOccupation: [
+    {
+      "@type": "Occupation",
+      name: "Research Assistant, Post-Quantum Cryptography",
+      occupationLocation: { "@type": "Organization", name: "University of Oulu (OUSPG)" },
+      skills: "Post-quantum cryptography, security testing, vulnerability research",
+    },
     {
       "@type": "Occupation",
       name: "Full Stack Software Engineer",
